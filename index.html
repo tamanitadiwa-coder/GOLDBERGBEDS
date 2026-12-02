@@ -277,7 +277,6 @@ details ul{margin:0 0 14px;padding:0;list-style:none;font-size:13.5px;color:var(
 details li{padding:3px 0}
 details li::before{content:"·";margin-right:10px;color:var(--faint)}
 details textarea{width:100%;border:0;border-bottom:1px solid var(--line);background:none;font-size:16px;padding:6px 0 10px;margin-bottom:14px;outline:none;resize:none;color:var(--ink)}
-.asks{display:flex;flex-wrap:wrap;gap:10px 22px}
 .ask{font-size:12.5px;color:var(--soft);align-self:flex-start;border-bottom:1px solid var(--faint)}
 .act{position:fixed;z-index:3;left:0;right:0;bottom:0;padding:12px max(5vw,18px) calc(12px + var(--safe));display:flex;gap:10px;align-items:center;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid var(--line)}
 .act .pill{flex:1}
@@ -383,7 +382,7 @@ details textarea{width:100%;border:0;border-bottom:1px solid var(--line);backgro
 <footer class="wrap">
  <img src="img/mark.png" alt="">
  <div class="brand"><b>GOLDBERG BEDS</b><small>FURNITURE</small></div>
- <nav aria-label="Footer"><a href="tel:+27676658950">Call +27 67 665 8950</a><a id="waFoot" href="#">WhatsApp +27 78 067 9984</a><a href="https://wa.me/c/27780679984">WhatsApp catalogue</a><a href="#shop">Collection</a><button data-install hidden style="font-size:12.5px;color:var(--soft)">Add to Home Screen</button></nav>
+ <nav aria-label="Footer"><a id="waFoot" href="#">WhatsApp +27 78 067 9984</a><a href="https://wa.me/c/27780679984">WhatsApp catalogue</a><a href="#shop">Collection</a><button data-install hidden style="font-size:12.5px;color:var(--soft)">Add to Home Screen</button></nav>
  <p class="by">© <span id="yr">2026</span> Goldberg Beds · Website by <a href="https://tamany.tech">TAMANY.TECH</a></p>
 </footer>
 
@@ -428,7 +427,7 @@ details textarea{width:100%;border:0;border-bottom:1px solid var(--line);backgro
     <details id="pDet"><summary>Details</summary><ul id="pFeats"></ul></details>
     <details id="pNoteBox"><summary>Add a note — size, colour or changes</summary><textarea id="pNote" rows="2" maxlength="300" placeholder="e.g. single over double, in white" aria-label="Note for this piece"></textarea></details>
    </div>
-   <div class="asks"><a class="ask" id="pAsk" href="#">Ask about this piece on WhatsApp</a><a class="ask" href="tel:+27676658950">Call +27 67 665 8950</a></div>
+   <a class="ask" id="pAsk" href="#">Ask about this piece on WhatsApp</a>
   </div>
   <div class="act">
    <div class="qty"><button id="qm" aria-label="Fewer">−</button><span id="qv">1</span><button id="qp" aria-label="More">+</button></div>
